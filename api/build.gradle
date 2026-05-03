@@ -1,0 +1,13 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+application {
+    mainClass = 'ru.netology.api.Main'
+}
+
+dependencies {
+    implementation project(':db')
+    implementation project(':service')
+}

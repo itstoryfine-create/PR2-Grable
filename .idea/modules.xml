@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/PR2.iml" filepath="$PROJECT_DIR$/.idea/PR2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/multimodule-project.iml" filepath="$PROJECT_DIR$/.idea/modules/multimodule-project.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/api/multimodule-project.api.iml" filepath="$PROJECT_DIR$/.idea/modules/api/multimodule-project.api.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/api/multimodule-project.api.main.iml" filepath="$PROJECT_DIR$/.idea/modules/api/multimodule-project.api.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/api/multimodule-project.api.test.iml" filepath="$PROJECT_DIR$/.idea/modules/api/multimodule-project.api.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/db/multimodule-project.db.iml" filepath="$PROJECT_DIR$/.idea/modules/db/multimodule-project.db.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/db/multimodule-project.db.main.iml" filepath="$PROJECT_DIR$/.idea/modules/db/multimodule-project.db.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/db/multimodule-project.db.test.iml" filepath="$PROJECT_DIR$/.idea/modules/db/multimodule-project.db.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/service/multimodule-project.service.iml" filepath="$PROJECT_DIR$/.idea/modules/service/multimodule-project.service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/service/multimodule-project.service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/service/multimodule-project.service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/service/multimodule-project.service.test.iml" filepath="$PROJECT_DIR$/.idea/modules/service/multimodule-project.service.test.iml" />
+    </modules>
+  </component>
+</project>
